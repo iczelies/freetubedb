@@ -85,7 +85,7 @@ export class BitbucketWizardComponent implements AfterViewInit {
 
     }
 
-    private dismissModal() {
+    dismissModal() {
         this.modalController.dismiss();
     }
 }
